@@ -9,6 +9,56 @@
    "seconds": 391,
    "mb": 81.9,
    "notes": 3717
+  },
+  {
+   "slot": 1,
+   "title": "Shucks V1 (Recreation)",
+   "credit": "Shucks V1 recreation (mod files name no author)",
+   "mod": "ShucksV1",
+   "tags": "shucks v1",
+   "seconds": 271,
+   "mb": 57.7,
+   "notes": 1325
+  },
+  {
+   "slot": 2,
+   "title": "Shucks V2 (With Lyrics)",
+   "credit": "larp goji",
+   "mod": "ShuckV2WithLyrics",
+   "tags": "shucks v2 lyrics",
+   "seconds": 312,
+   "mb": 36.3,
+   "notes": 2041
+  },
+  {
+   "slot": 3,
+   "title": "Shucks Restored",
+   "credit": "Music by mcglitchedyt, chart by Sakura",
+   "mod": "shucks_restored",
+   "tags": "shucks restored",
+   "seconds": 271,
+   "mb": 59.5,
+   "notes": 1371
+  },
+  {
+   "slot": 4,
+   "title": "Shucks: Rauls Take",
+   "credit": "Music by Raul, chart by Sakura, art by Myothes",
+   "mod": "shucks_raulstake",
+   "tags": "shucks raul",
+   "seconds": 317,
+   "mb": 67.9,
+   "notes": 1411
+  },
+  {
+   "slot": 5,
+   "title": "Shucks Remix",
+   "credit": "Remix by Fabicholas",
+   "mod": "Shuck remix",
+   "tags": "shucks fabicholas",
+   "seconds": 258,
+   "mb": 56.9,
+   "notes": 1281
   }
  ]
 }
