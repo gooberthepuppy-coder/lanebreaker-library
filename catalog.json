@@ -1,6 +1,36 @@
 {
  "songs": [
   {
+   "slot": 7,
+   "title": "Irida (Revival Demo)",
+   "credit": "Jomihep (JII Restored Demo); original mod by BetaSheep and Boing Bingus",
+   "mod": "irida-revival-demo",
+   "tags": "irida revival jii jeffy irida",
+   "seconds": 365,
+   "mb": 77.2,
+   "notes": 1626
+  },
+  {
+   "slot": 8,
+   "title": "Revenant (Revival Demo)",
+   "credit": "Jomihep (JII Restored Demo); original mod by BetaSheep and Boing Bingus",
+   "mod": "irida-revival-demo",
+   "tags": "irida revival jii jeffy revenant",
+   "seconds": 410,
+   "mb": 49.0,
+   "notes": 2779
+  },
+  {
+   "slot": 9,
+   "title": "Shucks (Irida Revival Demo)",
+   "credit": "Jomihep (JII Restored Demo); original mod by BetaSheep and Boing Bingus",
+   "mod": "irida-revival-demo",
+   "tags": "irida revival jii jeffy shucks",
+   "seconds": 391,
+   "mb": 84.9,
+   "notes": 3714
+  },
+  {
    "slot": 0,
    "title": "Shucks Demo",
    "credit": "Shucks Demo, music by duccly & Ezzy",
@@ -9,6 +39,26 @@
    "seconds": 391,
    "mb": 81.9,
    "notes": 3717
+  },
+  {
+   "slot": 5,
+   "title": "Shucks Remix",
+   "credit": "Remix by Fabicholas",
+   "mod": "Shuck remix",
+   "tags": "shucks fabicholas",
+   "seconds": 258,
+   "mb": 56.9,
+   "notes": 1281
+  },
+  {
+   "slot": 3,
+   "title": "Shucks Restored",
+   "credit": "Music by mcglitchedyt, chart by Sakura",
+   "mod": "shucks_restored",
+   "tags": "shucks restored",
+   "seconds": 271,
+   "mb": 59.5,
+   "notes": 1371
   },
   {
    "slot": 1,
@@ -31,14 +81,14 @@
    "notes": 2041
   },
   {
-   "slot": 3,
-   "title": "Shucks Restored",
-   "credit": "Music by mcglitchedyt, chart by Sakura",
-   "mod": "shucks_restored",
-   "tags": "shucks restored",
-   "seconds": 271,
-   "mb": 59.5,
-   "notes": 1371
+   "slot": 6,
+   "title": "Shucks V3",
+   "credit": "Music by Ezzythecat, mod by CurtisDev, chart by drippy_ceo",
+   "mod": "shucksv3full",
+   "tags": "shucks v3 fixed",
+   "seconds": 355,
+   "mb": 76.4,
+   "notes": 2123
   },
   {
    "slot": 4,
@@ -49,26 +99,6 @@
    "seconds": 317,
    "mb": 67.9,
    "notes": 1411
-  },
-  {
-   "slot": 5,
-   "title": "Shucks Remix",
-   "credit": "Remix by Fabicholas",
-   "mod": "Shuck remix",
-   "tags": "shucks fabicholas",
-   "seconds": 258,
-   "mb": 56.9,
-   "notes": 1281
-  },
-  {
-   "slot": 6,
-   "title": "Shucks V3",
-   "credit": "Music by Ezzythecat, mod by CurtisDev, chart by drippy_ceo",
-   "mod": "shucksv3full",
-   "tags": "shucks v3 fixed",
-   "seconds": 355,
-   "mb": 76.4,
-   "notes": 2123
   }
  ]
 }
