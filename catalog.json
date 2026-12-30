@@ -1,3 +1,14 @@
 {
- "songs": []
+ "songs": [
+  {
+   "slot": 0,
+   "title": "Shucks Demo",
+   "credit": "Shucks Demo, music by duccly & Ezzy",
+   "mod": "Shucks Demo",
+   "tags": "shucks demo",
+   "seconds": 391,
+   "mb": 81.9,
+   "notes": 3717
+  }
+ ]
 }
