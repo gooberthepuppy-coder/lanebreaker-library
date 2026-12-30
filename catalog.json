@@ -59,6 +59,16 @@
    "seconds": 258,
    "mb": 56.9,
    "notes": 1281
+  },
+  {
+   "slot": 6,
+   "title": "Shucks V3",
+   "credit": "Music by Ezzythecat, mod by CurtisDev, chart by drippy_ceo",
+   "mod": "shucksv3full",
+   "tags": "shucks v3 fixed",
+   "seconds": 355,
+   "mb": 76.4,
+   "notes": 2123
   }
  ]
 }
